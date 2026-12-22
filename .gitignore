@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/reproduksi/
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
+
+outputs/reproduksi_ulang/
+outputs/extended/
+*.tmp
